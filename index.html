@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amanda · Composição de Custos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0a;--card:#141311;--ink:#f3eee2;--soft:#bdb6a6;--gold:#d4af37;--gold2:#9a7618;--line:rgba(212,175,55,.28)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--ink);font:16px/1.55 Montserrat,"Segoe UI",Arial,sans-serif;overflow-x:clip;min-height:100%}
+.page{position:relative;max-width:520px;margin:0 auto;padding:28px max(18px,env(safe-area-inset-left,0px)) 40px;isolation:isolate}
+.wheat{position:absolute;z-index:-1;top:-10px;left:50%;width:300px;height:520px;transform:translateX(-50%);opacity:.13;pointer-events:none}
+.top{display:grid;justify-items:center;text-align:center;gap:6px;padding-top:18px}
+.ring{width:148px;height:148px;border-radius:50%;padding:4px;background:linear-gradient(145deg,#f5d061,var(--gold) 45%,var(--gold2));box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--line)}
+.ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--bg)}
+h1{margin:18px 0 0;font-size:32px;line-height:1.05;letter-spacing:-.02em;font-weight:700}
+.role{margin:0;color:var(--gold);font-weight:600;font-size:16px}
+.bio{margin:6px 0 0;color:var(--soft);font-size:15px;max-width:34ch}
+.rule{width:64px;height:1px;background:var(--gold);margin:18px auto 4px;opacity:.8}
+.links{display:grid;gap:12px;margin-top:20px}
+.btn{display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 18px;border-radius:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);transition:transform .15s ease,border-color .15s ease,background .15s ease}
+.btn:hover{border-color:var(--gold);background:#1a1815}
+.btn:active{transform:scale(.985)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn svg{flex:none;width:26px;height:26px}
+.btn b{display:block;font-weight:600;font-size:16px;line-height:1.25}
+.btn small{display:block;color:var(--soft);font-size:13px;line-height:1.35;margin-top:2px}
+.btn .go{margin-left:auto;flex:none;width:18px;height:18px;opacity:.7}
+.main{background:linear-gradient(135deg,#f0cd5a,var(--gold) 55%,#b8921f);color:#14110a;border:0;min-height:72px}
+.main:hover{background:linear-gradient(135deg,#f5d670,#dcb846 55%,#c39c27)}
+.main small{color:#3b3014}
+.main .go{opacity:.9}
+h2{margin:36px 0 12px;font-size:20px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.who{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.who li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid rgba(243,238,226,.07)}
+.who .n{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font-weight:700;font-size:14px}
+.who b{display:block;font-weight:600}
+.who span{color:var(--soft);font-size:14px}
+.foot{margin-top:34px;text-align:center;color:var(--soft);font-size:13px}
+.foot a{color:var(--gold);text-decoration:none}
+.foot p{margin:4px 0}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+@media (max-width:400px){.ring{width:128px;height:128px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <svg class="wheat" viewBox="0 0 80 140" aria-hidden="true">
+    <g id="espiga" fill="none" stroke="#d4af37" stroke-linecap="round">
+      <path d="M41 139 C42 110 41 70 44 8" stroke-width="1.6"/>
+      <path d="M41.5 118 C30 112 22 100 18 86 C30 92 38 104 41.5 118 Z" fill="#d4af37" stroke-width=".8"/>
+    </g>
+  </svg>
+
+  <header class="top">
+    <div class="ring"><img src="https://lh3.googleusercontent.com/d/1kZX6ya0ZvmPXOXLMomSr-gDctSc_OWyS" alt="Foto de Amanda" width="140" height="140"></div>
+    <h1>Amanda</h1>
+    <p class="role">Licitações e Composição de Custos</p>
+    <p class="bio">Licitações desde 2011. Formo especialistas em composição de custos e formação de preços no padrão TCU. Profissão em alta, 100% online.</p>
+    <div class="rule"></div>
+  </header>
+
+  <nav class="links" aria-label="Links">
+    <a class="btn main" href="https://wa.me/5562992639998?text=Oi%20Amanda%2C%20quero%20saber%20da%201%C2%AA%20turma%20da%20mentoria" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>
+      <span><b>Quero a 1ª turma da mentoria</b><small>Garanta prioridade nas vagas pelo WhatsApp</small></span>
+      <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>
+    </a>
+    <a class="btn" href="https://wa.me/5562992639998?text=Oi%20Amanda%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20composi%C3%A7%C3%A3o%20de%20custos" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5 5 16a8.4 8.4 0 1 1 15.5-4.4z"/><path d="M9 8.6c.2 2.9 2.5 5.4 5.6 6l1.1-1.4-1.9-1-1 .8a4.6 4.6 0 0 1-2.2-2.2l.8-1-1-1.9z"/></svg>
+      <span><b>Tirar uma dúvida no WhatsApp</b><small>Sobre composição de custos ou a mentoria</small></span>
+      <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>
+    </a>
+    <a class="btn" href="https://www.instagram.com/amanda.licitacoesecomposicoes/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="#d4af37" stroke="none"/></svg>
+      <span><b>Conteúdo no Instagram</b><small>@amanda.licitacoesecomposicoes</small></span>
+      <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>
+    </a>
+  </nav>
+
+  <section>
+    <h2>Para quem é a mentoria</h2>
+    <ul class="who">
+      <li><span class="n">1</span><div><b>Quem quer mudar de carreira</b><span>Uma profissão com pouca gente qualificada, que dá para exercer de casa. Não exige formação específica.</span></div></li>
+      <li><span class="n">2</span><div><b>Direito, contabilidade e administração</b><span>Você já tem boa parte da base. A composição de custos vira o seu diferencial.</span></div></li>
+      <li><span class="n">3</span><div><b>Quem já trabalha com licitações</b><span>Ofereça um serviço a mais e dispute com propostas que se sustentam em qualquer diligência.</span></div></li>
+    </ul>
+  </section>
+
+  <footer class="foot">
+    <p>WhatsApp <a href="https://wa.me/5562992639998" target="_blank" rel="noopener">(62) 99263-9998</a></p>
+  </footer>
+</main>
+<script>
+{
+  const g=document.getElementById('espiga');
+  const grains=[[48,16,14],[37,34,-24],[53,38,46],[33,52,-28],[49,56,42],[30,70,-32],[46,74,38]];
+  g.insertAdjacentHTML('beforeend',grains.map(([x,y,a])=>`<ellipse cx="${x}" cy="${y}" rx="5.2" ry="9.5" transform="rotate(${a} ${x} ${y})" fill="#d4af37" stroke="none"/>`).join(''));
+}
+</script>
+</body>
+</html>
